@@ -17,30 +17,25 @@
     "@radix-ui/react-select": "^2.1.7",
     "@radix-ui/react-slot": "^1.2.0",
     "@radix-ui/react-tabs": "^1.1.9",
-    "@react-three/drei": "^10.0.4",
-    "@react-three/fiber": "^9.1.0",
     "@tailwindcss/typography": "^0.5.16",
-    "bcrypt": "^5.1.1",
     "bcryptjs": "^3.0.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.5.0",
-    "jsonwebtoken": "^9.0.2",
+    "jsonwebtoken": "^9.0.3",
     "lucide-react": "^0.483.0",
     "mongodb": "^6.13.0",
-    "mongoose": "^8.10.0",
-    "next": "15.2.8",
-    "next-auth": "^4.24.11",
+    "mongoose": "^8.24.10",
+    "next": "15.5.29",
+    "next-auth": "^4.24.15",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.54.2",
     "react-markdown": "^10.1.0",
-    "react-type-animation": "^3.2.0",
     "remark-gfm": "^4.0.1",
     "sonner": "^2.0.3",
     "tailwind-merge": "^3.0.2",
     "tailwindcss-animate": "^1.0.7",
-    "three": "^0.174.0",
     "zod": "^3.24.2"
   },
   "devDependencies": {
@@ -50,9 +45,15 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint-config-next": "15.1.6",
-    "postcss": "^8",
+    "eslint-config-next": "15.5.29",
+    "postcss": "^8.5.23",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "$postcss",
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    }
   }
 }
